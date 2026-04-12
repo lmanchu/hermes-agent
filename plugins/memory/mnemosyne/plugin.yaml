@@ -1,0 +1,5 @@
+name: mnemosyne
+description: "Mnemosyne context engine — injects real-time activity context and persona from local screen-capture pipeline"
+version: "1.0.0"
+author: "IrisGo"
+requires: []
